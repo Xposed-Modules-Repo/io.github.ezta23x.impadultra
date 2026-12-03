@@ -15,7 +15,7 @@
 
 ## 运行模式与下载
 
-本仓库同步提供 **LSPosed**（`impad.ultra-*-release.apk`，含 `arm64-v8a` / `armeabi-v7a` / `x86` / `x86_64` 四架构）与 **Zygisk**（`impad.ultra-zygisk-*.zip`）两种产物，也可前往 [主仓库 Releases](https://github.com/ezta23x/I-Am-Pad-Ultra/releases/latest) 下载：
+本仓库同步提供 **LSPosed**（`impad.ultra-*-release.apk`）与 **Zygisk**（`impad.ultra-zygisk-*.zip`）两种产物，也可前往 [主仓库 Releases](https://github.com/ezta23x/I-Am-Pad-Ultra/releases/latest) 下载：
 
 | 模式 | 产物 | 运行环境 | 说明 |
 | :--- | :--- | :--- | :--- |
@@ -30,9 +30,9 @@
 
 | 应用 | 包名 | 适配验证版本 | 说明 |
 | :--- | :--- | :--- | :--- |
-| **QQ** | `com.tencent.mobileqq` | `9.3.90` | 全品牌手机平板协同登录（不改 `Build.MODEL` 与 `Pandora`） |
+| **QQ** | `com.tencent.mobileqq` | `9.3.90` | 全品牌手机平板协同登录，保留原生机型信息 |
 | **TIM** | `com.tencent.tim` | `4.1.0` | 全品牌手机平板协同登录 |
-| **微信** | `com.tencent.mm` | `8.0.80` | 作为平板同时登录，保留手机端 UI 与 `:push` 后台保活 |
+| **微信** | `com.tencent.mm` | `8.0.80` | 作为平板同时登录，保留手机端 UI 与后台保活 |
 | **企业微信** | `com.tencent.wework` | `5.0.13` | 开启平板端多设备同时在线 |
 | **钉钉** | `com.alibaba.android.rimet` | `9.0.10` | 开启多端同时登录 |
 | **小红书** | `com.xingin.xhs` | `9.54.1` | 开启平板端多设备登录 |
