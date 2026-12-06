@@ -17,7 +17,7 @@
 
 - **保留真机环境**：全部支持应用均不修改 `Build.MODEL` 等机型参数，保留原生手机排版、屏幕密度与设备硬件标识。
 - **Zygisk / LSPosed 双模式**：一套代码同时提供免框架 Zygisk 模块与 LSPosed 模块，Zygisk 版纯内存加载、未启用应用即刻卸载放行。
-- **多应用与多开分身**：原生适配 12 款主流及政企应用与多开分身，支持按用户空间独立开关主空间与双开分身。
+- **多应用与多开分身**：原生适配 13 款主流及政企应用与多开分身，支持按用户空间独立开关主空间与双开分身。
 - **低侵入与自动缓存**：主流机型 QQ / TIM 走零 Hook 路径；需要解析混淆方法的宿主仅在首次冷启动或更新后扫描并缓存。
 
 ---
@@ -55,7 +55,7 @@
 | **钉钉** | `com.alibaba.android.rimet` / `com.alibaba.dingtalk.global` | `9.0.10` / `9.0.110` | 国内版与国际版（DingTalk）均支持 |
 | **小红书** | `com.xingin.xhs` | `9.54.1` | 平板协同登录 |
 | **拼多多** | `com.xunmeng.pinduoduo` | `8.34.0` | 仅作用于主进程 |
-| **政企定制端** | `com.airchina.wecompro` / `com.zwfw.YueZhengYi` / `com.cscec.portal` / `cn.powerchina.pact` | — | 国航之翼、粤政易、中建门户、中电建 |
+| **政企定制端** | `com.airchina.wecompro` / `com.zwfw.YueZhengYi` / `com.cscec.portal` / `cn.powerchina.pact` / `com.tencent.weworklocal` | — | 国航之翼、粤政易、中建门户、中电建、交建通 |
 
 ---
 
@@ -64,7 +64,7 @@
 - **框架痕迹说明**：LSPosed 模式下主流机型 QQ / TIM 同样走零 Hook 路径，但 Xposed 框架本身的注入痕迹无法由模块消除；对风控敏感的场景建议使用 Zygisk 模式。
 - **品牌兼容性**：当前主要基于小米真机实测；OPPO / 一加 / 真我等需适配厂商系统接口的机型无法做到零驻留。其他品牌或第三方 ROM 如遇异常欢迎附日志反馈。
 - **环境隐藏**：若目标应用检测 Root、挂载或管理器包名，请配合 Shamiko、Zygisk Assistant、HMA 等常规隐藏方案使用。
-- **问题反馈**：前往 [GitHub Issues](https://github.com/yocolus/I-Am-Pad-Ultra/issues) 提交机型、ROM、运行模式、应用版本与日志信息。Zygisk 用户可在 WebUI 点击 **「复制诊断信息」** 一键收集。
+- **问题反馈**：前往 [GitHub Issues](https://github.com/yocolus/I-Am-Pad-Ultra/issues) 提交机型、ROM、运行模式、应用版本与日志信息。Zygisk 用户如需排查冷启动问题，可先在 WebUI 开启 **「详细日志」** 并保存、复现问题后点击 **「复制诊断信息」** 一键收集（排障完成后建议关闭）。
 
 ---
 
